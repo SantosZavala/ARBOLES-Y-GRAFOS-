@@ -1,0 +1,14 @@
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\bin\Debug\net10.0\Programa2_Grafo_Dijkstra.exe
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\bin\Debug\net10.0\Programa2_Grafo_Dijkstra.deps.json
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\bin\Debug\net10.0\Programa2_Grafo_Dijkstra.runtimeconfig.json
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\bin\Debug\net10.0\Programa2_Grafo_Dijkstra.dll
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\bin\Debug\net10.0\Programa2_Grafo_Dijkstra.pdb
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\Programa2_Grafo_Dijkstra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\Programa2_Grafo_Dijkstra.AssemblyInfoInputs.cache
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\Programa2_Grafo_Dijkstra.AssemblyInfo.cs
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\Programa2_Grafo_Dijkstra.csproj.CoreCompileInputs.cache
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\Programa2_Grafo_Dijkstra.dll
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\refint\Programa2_Grafo_Dijkstra.dll
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\Programa2_Grafo_Dijkstra.pdb
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\Programa2_Grafo_Dijkstra.genruntimeconfig.cache
+C:\Users\zahid\source\repos\Programa2_Grafo_Dijkstra\Programa2_Grafo_Dijkstra\obj\Debug\net10.0\ref\Programa2_Grafo_Dijkstra.dll
